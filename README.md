@@ -54,8 +54,8 @@ Certificate Hierarchy
     * PHYTEC-FIT-IMG4096: RSA-4096 key for signing individual images inside the
       FIT-Image
       * used for u-boot with signed boot script
-  * `rauc-intermediate`: PHYTEC-rauc Intermediate CA with RSA-2048
-    * `development-1`: PHYTEC-RAUC-Dev1 for signing rauc update bundles with RSA-2048
+  * `rauc-intermediate`: PHYTEC-rauc Intermediate CA with ECDSA P-521 (secp521r1)
+    * `development-1`: PHYTEC-RAUC-Dev1 for signing rauc update bundles with ECDSA P-521 (secp521r1)
   * `rauc-intermediate-crypt`: PHYTEC-RAUC-CRYPT Intermediate CA for signing crypt device certificates with RSA-4096
     * `PHYTEC-RAUC-CRYPT-recipients`: Device certificates for encrypting the rauc update bundle with RSA-4096
   * `kernel_modsign`: PHYTEC-modsign for signing kernel modules with RSA-4096
